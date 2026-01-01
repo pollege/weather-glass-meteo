@@ -100,8 +100,8 @@ export const DOM = {
             card.className = 'forecast-card';
             card.innerHTML = `
                 <div style="font-weight: 500;">${dayStr}</div>
-                <div style="font-size: 2rem;">${this.getWeatherEmoji(code)}</div>
-                <div style="font-weight: bold;">${max}° / ${min}°</div>
+                <div class="weather-icon" style="font-size: 2rem;">${this.getWeatherEmoji(code)}</div>
+                <div style="font-weight: bold;">${max}° <span style="opacity:0.7">/ ${min}°</span></div>
             `;
             scrollContainer.appendChild(card);
         }

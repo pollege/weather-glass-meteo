@@ -175,6 +175,71 @@ button:hover {
     gap: 0.5rem;
 }
 
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    #app {
+        padding: 1rem;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        /* Stack sidebar and main */
+        height: auto;
+        /* Allow content to grow */
+        gap: 1.5rem;
+    }
+
+    .glass-panel {
+        padding: 1.5rem;
+    }
+
+    /* Adjust sidebar for mobile */
+    .sidebar {
+        flex-direction: row;
+        /* Usually simpler header-like on mobile, or keep column? */
+        /* Let's keep it column but ensure it doesn't take too much space */
+        gap: 1rem;
+    }
+
+    /* Make search box full width */
+    .search-box {
+        width: 100%;
+    }
+
+    /* Favorites on mobile: maybe hide or collapsible? 
+       For now, let's keep them visible but compact if needed.
+    */
+
+    /* Font resizing */
+    #city-name {
+        font-size: 2rem !important;
+        /* Override inline style if necessary, or better update JS to use classes */
+    }
+
+    #weather-container div:last-child {
+        font-size: 3rem !important;
+    }
+
+    /* Fix forecast containers overflow/wrap */
+    #forecast-container,
+    #humidity-container {
+        flex-wrap: wrap;
+        /* Allow wrapping on very small screens? */
+        /* Or enable scrolling again since 7 items might squash too much */
+        overflow-x: auto;
+        justify-content: flex-start;
+        /* Start from left if scrolling */
+        gap: 0.5rem;
+    }
+
+    .forecast-card {
+        min-width: 80px;
+        /* Force minimum width to ensure readability */
+        flex: 0 0 auto;
+        /* Don't shrink too much, allow scroll */
+    }
+}
+
 .favorites li {
     padding: 0.8rem;
     background: rgba(255, 255, 255, 0.05);

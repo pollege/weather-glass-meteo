@@ -55,3 +55,20 @@ Whenever you want to update the live site:
    git push
    ```
 3. Vercel will detect the push and automatically redeploy!
+
+## Troubleshooting: Password Authentication Failed
+If you see an error like `Password authentication is not supported`, it means you cannot use your standard GitHub password. You must use a **Personal Access Token (PAT)**.
+
+**How to get a Token:**
+1. Log in to GitHub and go to **Settings**.
+2. Scroll down to **Developer settings** (bottom left).
+3. Click **Personal access tokens** -> **Tokens (classic)**.
+4. Click **Generate new token (classic)**.
+5. Give it a name (e.g., "PC Antigravity").
+6. **Important**: Check the box **`repo`** (Full control of private repositories).
+7. Click **Generate token**.
+8. **COPY** the token (it starts with `ghp_...`). You won't see it again.
+
+**How to use it:**
+- When the terminal asks for `Password for 'https://...@github.com':`, **PASTE** this token.
+- *Note:* You won't see any characters appear while pasting. Just paste and press Enter.
