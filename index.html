@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Glass Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div id="app">
+    <div class="glass-panel dashboard-grid">
+      <!-- Sidebar: Search & Favorites -->
+      <aside class="sidebar">
+        <div class="search-box">
+          <h2>Meteo</h2>
+          <div class="search-container" style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+            <input type="text" id="city-input" placeholder="Cerca città...">
+            <button id="search-btn">🔍</button>
+          </div>
+        </div>
+
+        <div class="favorites">
+          <h3>Preferiti</h3>
+          <ul id="favorites-list" style="list-style: none; padding: 0; margin-top: 1rem;">
+            <!-- Favorites will act here -->
+            <li style="padding: 0.5rem; background: rgba(255,255,255,0.05); border-radius: 8px; margin-bottom: 0.5rem;">
+              Roma</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Content: Weather Display -->
+      <main class="main-content">
+        <div id="weather-container">
+          <h1 id="city-name" style="font-size: 3rem;">Seleziona una città</h1>
+          <p id="weather-desc" style="font-size: 1.5rem; opacity: 0.8;">--</p>
+          <div style="font-size: 4rem; font-weight: bold; margin: 1rem 0;">--°C</div>
+        </div>
+
+        <div id="forecast-container" class="glass-panel"
+          style="background: rgba(0,0,0,0.1); padding: 1.5rem; display: flex; justify-content: space-between; gap: 1rem;">
+          <!-- Forecast rendered by JS -->
+        </div>
+
+        <div id="humidity-container" class="glass-panel"
+          style="background: rgba(0,0,0,0.1); padding: 1.5rem; display: flex; justify-content: space-between; gap: 1rem;">
+          <!-- Humidity Forecast rendered by JS -->
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
